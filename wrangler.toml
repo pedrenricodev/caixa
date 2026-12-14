@@ -1,0 +1,33 @@
+name = "caixa"
+main = "src/worker.ts"
+compatibility_date = "2026-09-01"
+
+# Seu nome: aparece na saudação ("Bom dia, Ana") e no menu.
+[vars]
+NOME = "Você"
+
+# Puxa as transações do banco (Meu Pluggy) às 08h e às 19h de Brasília.
+# Sem as chaves da Pluggy, não faz nada.
+[triggers]
+crons = ["0 11 * * *", "0 22 * * *"]
+
+# Workers AI: transcreve o áudio do assistente (Whisper).
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "caixa"
+database_id = "COLE-AQUI-O-ID-DO-SEU-BANCO"
+
+# As páginas ficam em .html e entram no bundle como texto.
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
+
+# Ícones do app (tela inicial do celular) entram no bundle como binário.
+[[rules]]
+type = "Data"
+globs = ["**/*.png"]
+fallthrough = true

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#eef1f6">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Caixa">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cdefs%3E%3CradialGradient id=%22h%22 cx=%220%22 cy=%220%22 r=%221%22 gradientTransform=%22translate%2854 8%29 scale%2848%29%22%3E%3Cstop offset=%220%22 stop-color=%22%237c5cff%22 stop-opacity=%22.45%22/%3E%3Cstop offset=%221%22 stop-color=%22%237c5cff%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3ClinearGradient id=%22l%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%220%22%3E%3Cstop offset=%220%22 stop-color=%22%238f7bff%22/%3E%3Cstop offset=%221%22 stop-color=%22%23c4b5fd%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23111113%22/%3E%3Crect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22url%28%23h%29%22/%3E%3Cpath d=%22M12 33h9l6-15 10 30 6-15h9%22 fill=%22none%22 stroke=%22url%28%23l%29%22 stroke-width=%225.5%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Entrar · Caixa</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<style>
+:root { --bg: #eef1f6; --card: #fff; --fg: #0f172a; --muted: #64748b; --line: #e6e9f0; --blue: #2563eb; --red: #dc2626; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg); font-family: "Inter", system-ui, sans-serif; padding: 16px max(16px, env(safe-area-inset-right)) 16px max(16px, env(safe-area-inset-left)); }
+form { background: var(--card); border-radius: 20px; padding: 28px 24px; width: min(360px, 100%); display: grid; gap: 14px; box-shadow: 0 4px 24px rgba(15, 23, 42, .06); }
+.av { width: 44px; height: 44px; border-radius: 50%; background: var(--blue); color: #fff; display: grid; place-items: center; font-weight: 700; }
+h1 { margin: 0; font-size: 20px; }
+p { margin: 0; color: var(--muted); font-size: 14px; }
+label { display: grid; gap: 6px; font-size: 13px; color: var(--muted); }
+input { border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 10px; padding: 12px; font: inherit; font-size: 16px; }
+input:focus { outline: 2px solid var(--blue); outline-offset: -1px; }
+button { border: 0; background: var(--blue); color: #fff; padding: 12px; border-radius: 10px; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer; }
+.erro { color: var(--red); font-size: 13px; }
+</style>
+</head>
+<body>
+<form method="post" action="/entrar">
+  <span class="av">PE</span>
+  <h1>Caixa</h1>
+  <p>Operação e casa, num lugar só.</p>
+  <label for="senha">Senha<input id="senha" name="senha" type="password" autocomplete="current-password" required autofocus></label>
+  <!--ERRO-->
+  <button type="submit">Entrar</button>
+</form>
+</body>
+</html>

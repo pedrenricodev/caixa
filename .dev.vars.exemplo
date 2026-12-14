@@ -1,0 +1,6 @@
+# Copie para .dev.vars para rodar no seu computador (npm run dev).
+CAIXA_SENHA=local
+SESSAO_SEGREDO=qualquer-texto-longo-so-para-testar
+# Opcionais:
+# ANTHROPIC_API_KEY=sk-ant-...
+# INGEST_TOKEN=um-token-qualquer
